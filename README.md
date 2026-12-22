@@ -1,3 +1,5 @@
+> **Status: Archived.** This repository is archived as a read-only reference implementation. The internal local/cloud agent relay workflow was retired on 2026-11-20 and is no longer actively maintained.
+
 # Agent Relay
 
 Git-backed task handoff between local and cloud AI agents.
